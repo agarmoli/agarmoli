@@ -5,12 +5,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/agarciamolina/">
-    <img src="https://img.shields.io/badge/LinkedIn-Adrián_García-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
 ## Hey 👋
 
 I'm **Adrián**, an engineer working at the intersection of **platform engineering, software and artificial intelligence**.
