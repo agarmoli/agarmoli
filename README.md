@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/cover.png" alt="Adrián García — byGarcia" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.svg" />
+    <img src="./assets/cover-light.svg" alt="Adrián García — byGarcia · Platform engineering, AI, software · From infrastructure to intelligence" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
