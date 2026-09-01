@@ -40,14 +40,6 @@ When I'm not doing that, I'm usually experimenting with my homelab, self-hosting
 - Designing platforms that make infrastructure and AI easier for developers to consume.
 - Continuously evolving a probably-unnecessarily-capable self-hosted lab.
 
-## Projects
-
-I use GitHub to publish **tools, experiments, infrastructure and things I build because I wanted them to exist**.
-
-Some are polished projects. Others are ideas I'm actively exploring.
-
-**The interesting ones are pinned below ↓**
-
 <br />
 
 <div align="center">
