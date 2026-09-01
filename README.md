@@ -79,13 +79,13 @@ after_hours: Self-hosting everything — DNS, passwords, smart home, you name it
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=agarmoli&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=byGarcia&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
 &nbsp;&nbsp;
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=agarmoli&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=byGarcia&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
 
 <br/><br/>
 
-<img width="700" src="https://github-readme-activity-graph.vercel.app/graph?username=agarmoli&theme=github-compact&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&area_color=58A6FF" />
+<img width="700" src="https://github-readme-activity-graph.vercel.app/graph?username=byGarcia&theme=github-compact&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&area_color=58A6FF" />
 
 </div>
 
@@ -93,7 +93,7 @@ after_hours: Self-hosting everything — DNS, passwords, smart home, you name it
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=agarmoli&color=58A6FF&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=byGarcia&color=58A6FF&style=flat-square&label=Profile+Views)
 
 *`while (alive) { code(); automate(); repeat(); }`*
 
