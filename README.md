@@ -1,100 +1,59 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/cover.png" alt="Adrián García — byGarcia" width="100%" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&height=70&lines=From+bare+metal+to+pixel-perfect.;Shipping+end+to+end.+%F0%9F%9A%80" alt="Typing SVG" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/agarciamolina/">
+    <img src="https://img.shields.io/badge/LinkedIn-Adrián_García-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-<br/>
+## Hey 👋
 
-# `> whoami`
+I'm **Adrián**, an engineer working at the intersection of **platform engineering, software and artificial intelligence**.
 
-**Adrian Garcia** — Platform Engineer · AI Architect · Self-Hosting Enthusiast
+I like building systems end to end — from infrastructure and cloud platforms to developer tooling, products and AI agents that can do useful work in the real world.
 
-<br/>
+A lot of what I do comes down to the same idea: **remove friction, automate what repeats and turn good prototypes into systems that actually ship**.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agarciamolina/)
+When I'm not doing that, I'm usually experimenting with my homelab, self-hosting something new or finding another thing that probably shouldn't require manual work.
 
-</div>
+## What I build
 
----
+- **AI & Agentic Systems** — AI platforms, LLMs, agents, MCP, model orchestration and developer tooling.
+- **Platforms & Developer Experience** — cloud architecture, Kubernetes, containers, CI/CD and infrastructure automation.
+- **Software & Products** — tools and applications built end to end, from architecture to production.
+- **Self-hosted Infrastructure** — Proxmox, networking, DNS, storage, security and home automation.
 
-```yaml
-name: Adrian Garcia
-role: Platform Engineer & AI Architect
-focus: Building systems where AI agents ship production code
-philosophy: If it can be automated, it should be
-after_hours: Self-hosting everything — DNS, passwords, smart home, you name it
-```
+## Toolbox
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nodejs,postgres,docker,kubernetes,azure,github,linux&perline=11" alt="Tech stack" />
+</p>
 
-### Tech Stack
+`OpenAI` · `Claude` · `MCP` · `GitHub Actions` · `Proxmox` · `Home Assistant`
 
-**Languages**
+## Right now
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+- Building **AI systems that go beyond chat** and can perform meaningful work.
+- Exploring **agentic development**, MCP, model orchestration and AI-powered engineering workflows.
+- Designing platforms that make infrastructure and AI easier for developers to consume.
+- Continuously evolving a probably-unnecessarily-capable self-hosted lab.
 
-**Frontend**
+## Projects
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+I use GitHub to publish **tools, experiments, infrastructure and things I build because I wanted them to exist**.
 
-**Backend & Runtime**
+Some are polished projects. Others are ideas I'm actively exploring.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+**The interesting ones are pinned below ↓**
 
-**Cloud & Infrastructure**
-
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Data**
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**AI**
-
-![Claude](https://img.shields.io/badge/Claude-D4A574?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-FF6600?style=for-the-badge&logoColor=white)
-
-**Self-Hosting**
-
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Vaultwarden](https://img.shields.io/badge/Vaultwarden-175DDC?style=for-the-badge&logo=bitwarden&logoColor=white)
-![AdGuard](https://img.shields.io/badge/AdGuard-68BC71?style=for-the-badge&logo=adguard&logoColor=white)
-![Zigbee2MQTT](https://img.shields.io/badge/Zigbee2MQTT-FFC135?style=for-the-badge&logo=zigbee&logoColor=black)
-
----
-
-### GitHub Stats
+<br />
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=byGarcia&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
-&nbsp;&nbsp;
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=byGarcia&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+### byGarcia
 
-<br/><br/>
-
-<img width="700" src="https://github-readme-activity-graph.vercel.app/graph?username=byGarcia&theme=github-compact&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=c9d1d9&area=true&area_color=58A6FF" />
-
-</div>
-
----
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=byGarcia&color=58A6FF&style=flat-square&label=Profile+Views)
-
-*`while (alive) { code(); automate(); repeat(); }`*
+<sub>From infrastructure to intelligence.</sub>
 
 </div>
